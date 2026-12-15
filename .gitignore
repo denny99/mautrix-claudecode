@@ -1,0 +1,5 @@
+/claudecode
+*.db
+config.yaml
+registration.yaml
+api-token

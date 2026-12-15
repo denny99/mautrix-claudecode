@@ -1,0 +1,13 @@
+# Matrix-Nutzer, dessen Claude-Code-Sitzungen die API bringt. Für ihn legt die Bridge beim Start einen
+# Login an, falls noch keiner da ist (es gibt nichts abzufragen: die Sitzungen kommen vom Mod).
+matrix_user: ""
+# HTTP-API für den Claude-Code-Mod auf dem Mac.
+api:
+    # Adresse im Container. Nach außen nur im LAN (Port-Mapping auf die LAN-Adresse des Hosts im Compose).
+    listen: 0.0.0.0:29343
+    # Datei mit dem geteilten Token (eine Zeile, Modus 600). Nie in die Config schreiben.
+    token_file: /data/api-token
+    # Wie lange eine Matrix-Antwort auf den Mod wartet, bevor sie verfällt.
+    inbox_ttl_hours: 24
+# Längere Antworten von Claude werden hier gekürzt (Zeichen).
+max_text_length: 30000
